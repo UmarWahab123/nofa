@@ -1,0 +1,30 @@
+@import 'tailwindcss';
+
+@source '../views';
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source "../**/*.blade.php";
+@source "../**/*.js";
+@source "../**/*.vue";
+
+@theme {
+    --color-primary: #0061A1;      /* Blue */
+    --color-secondary: #FFBA03;    /* Yellow/Gold */
+    --color-tertiary: #009661;     /* Green */
+    --color-accent: #FF3D0D;       /* Red/Orange */
+    --color-special-background: #AD9562;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;     /* Firefox */
+}
+
+body.swal2-shown { 
+  overflow: auto !important; 
+  padding-right: 0 !important; 
+}
